@@ -1,0 +1,8 @@
+Crimson Eye 2.0
+
+Derleme      powershell -ExecutionPolicy Bypass -File build.ps1
+Testler      powershell -ExecutionPolicy Bypass -File Test\test.ps1   (-Goruntu: yalnızca örnek görüntüler)
+Kurulu kopya %LOCALAPPDATA%\CrimsonEye
+Eski sürüm   %LOCALAPPDATA%\CrimsonEye\yedek-v1
+
+Komutlar: --background  --pause  --resume  --state  --saver  --quit
